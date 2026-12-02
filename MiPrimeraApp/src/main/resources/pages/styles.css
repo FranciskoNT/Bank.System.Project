@@ -1,0 +1,21 @@
+.root{
+    -fx-background-color: #f0f0f0;
+    -fx-font-family: "Arial", "Helvetica Neue", sans-serif;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-border-radius: 6px;
+    -fx-cursor: hand;
+}
+
+button:hover {
+    -fx-background-color: #1e40af;
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox
+spacing="10"
+alignment="CENTER"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.ejemplo.Controllers.MainController"
+>
+    <Label text="Enter your username" />
+    <TextField maxWidth="200" />
+    <Label text="Enter your password" />
+    <TextField maxWidth="200" />
+    <Button text="Log In" onAction="#goToProductView"/>
+    <Label text="" />
+    <Label text="Do you already have an account with us?" />
+    <Button text="Sign Up free here" onAction="#greet"/>
+</VBox>

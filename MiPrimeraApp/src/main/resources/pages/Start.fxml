@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox
+spacing="10"
+alignment="CENTER">
+    <Label text="Who are you?" />
+    <Label text=" " />
+    <Button text="User" maxWidth="200"/>
+    <Button text="Administrator" maxWidth="200"/>    
+</VBox>

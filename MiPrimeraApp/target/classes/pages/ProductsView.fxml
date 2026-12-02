@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+    xmlns:fx="http://javafx.com/javafx"
+    fx:controller="com.ejemplo.Controllers.ProductController"
+>  
+
+<Label text="Product Administration" />
+    <GridPane>
+        <Label text="Product Name:" GridPane.rowIndex="0" />
+        <TextField fx:id="txtName" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Product Price:" GridPane.rowIndex="1" />
+        <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Product Quantity:" GridPane.rowIndex="2" />
+        <TextField fx:id="txtQuantity" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+    </GridPane>
+
+    <HBox>
+        <Button text ="Save Product" onAction="#create" />
+        <Button text ="Update Product" onAction="#update" />
+        <Button text ="Delete Product" onAction="#delete" />
+
+    </HBox>
+
+    <TableView
+    fx:id="productsTable"
+    >
+        <columns>
+            <TableColumn
+            text="ID"
+            fx:id="colId"
+            prefWidth="80"
+            >
+            </TableColumn>
+            <TableColumn
+            text="Name"
+            fx:id="colName"
+            prefWidth="80"
+            >
+            </TableColumn>
+            <TableColumn
+            text="Price"
+            fx:id="colPrice"
+            prefWidth="80"
+            >
+            </TableColumn>
+            <TableColumn
+            text="Quantity"
+            fx:id="colQuantity"
+            prefWidth="80"
+            >
+            </TableColumn>
+        </columns>
+    </TableView>
+
+</VBox>

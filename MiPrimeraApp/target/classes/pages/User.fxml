@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox
+spacing="10"
+alignment="CENTER">
+    <Label text="Enter your username" />
+    <TextField maxWidth="200" />
+    <Label text="Enter your e-mail" />
+    <TextField maxWidth="200" />
+    <Label text="Enter your phone number" />
+    <TextField maxWidth="200" />
+    <Label text="Enter your password" />
+    <TextField maxWidth="200" />
+    <Label text="Confirm your password" />
+    <TextField maxWidth="200" />
+    <Button text="Sign Up" />
+</VBox>
