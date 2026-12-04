@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.AdminHomeController">
+    <Label text="Users" styleClass="title" />
+    <TableView fx:id="tblUsers" maxWidth="720">
+        <columns>
+            <TableColumn fx:id="colName" text="Name" prefWidth="300" />
+            <TableColumn fx:id="colAccount" text="Account" prefWidth="240" />
+            <TableColumn fx:id="colBalance" text="Balance" prefWidth="160" />
+        </columns>
+    </TableView>
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="View profile" onAction="#viewProfile" />
+        <Button text="Delete" styleClass="danger" onAction="#deleteUser" />
+        <Button text="Log Out" styleClass="secondary" onAction="#logOut" />
+    </HBox>
+</VBox>

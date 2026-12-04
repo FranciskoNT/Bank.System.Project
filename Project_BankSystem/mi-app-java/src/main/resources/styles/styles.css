@@ -1,0 +1,143 @@
+/* Diseño minimalista blanco y verde */
+
+.root {
+    -verde: #15803d;
+    -verde-oscuro: #14532d;
+    -verde-suave: #f0fdf4;
+    -texto: #1f2937;
+    -texto-suave: #6b7280;
+    -borde: #d1d5db;
+    -peligro: #b91c1c;
+    -fx-background-color: white;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-accent: -verde;
+    -fx-focus-color: -verde;
+    -fx-faint-focus-color: transparent;
+}
+
+.screen {
+    -fx-padding: 24 40 24 40;
+}
+
+/* Textos */
+.label {
+    -fx-text-fill: -texto;
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -verde-oscuro;
+}
+
+.subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: -texto-suave;
+}
+
+.balance {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -verde;
+}
+
+.code {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -verde-oscuro;
+    -fx-background-color: -verde-suave;
+    -fx-background-radius: 8;
+    -fx-padding: 6 24 6 24;
+}
+
+.status {
+    -fx-font-size: 12px;
+    -fx-text-fill: -texto-suave;
+}
+
+.status-error {
+    -fx-text-fill: -peligro;
+}
+
+.card {
+    -fx-background-color: -verde-suave;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+}
+
+/* Campos de texto */
+.text-field,
+.password-field {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: -borde;
+    -fx-border-radius: 6;
+    -fx-padding: 8 10 8 10;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: -verde;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+/* Botón principal */
+.button {
+    -fx-background-color: -verde;
+    -fx-background-radius: 6;
+    -fx-border-color: -verde;
+    -fx-border-radius: 6;
+    -fx-text-fill: white;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: -verde-oscuro;
+    -fx-border-color: -verde-oscuro;
+}
+
+/* Botón secundario */
+.button.secondary {
+    -fx-background-color: white;
+    -fx-text-fill: -verde;
+}
+
+.button.secondary:hover {
+    -fx-background-color: -verde-suave;
+}
+
+/* Botón para eliminar */
+.button.danger {
+    -fx-background-color: white;
+    -fx-border-color: -peligro;
+    -fx-text-fill: -peligro;
+}
+
+.button.danger:hover {
+    -fx-background-color: #fef2f2;
+}
+
+/* Tablas */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+    -fx-selection-bar: #dcfce7;
+    -fx-selection-bar-non-focused: #dcfce7;
+}
+
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: -verde-suave;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: -verde-oscuro;
+}
+
+/* Ventanas de aviso */
+.dialog-pane {
+    -fx-background-color: white;
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.StartController">
+    <Label text="Bank System" styleClass="title" />
+    <Label text="Who are you?" styleClass="subtitle" />
+    <Button text="User" prefWidth="280" onAction="#goToLogIn" />
+    <Button text="Administrator" prefWidth="280" styleClass="secondary" onAction="#goToAdminLogIn" />
+    <Label fx:id="lblStatus" styleClass="status" wrapText="true" maxWidth="500" textAlignment="CENTER" />
+</VBox>

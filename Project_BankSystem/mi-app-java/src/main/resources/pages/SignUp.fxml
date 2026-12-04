@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.SignUpController">
+    <Label text="Sign Up" styleClass="title" />
+    <TextField fx:id="txtName" promptText="Username (3 to 30 letters)" maxWidth="280" />
+    <TextField fx:id="txtEmail" promptText="E-mail (.com, .mx or .edu)" maxWidth="280" />
+    <TextField fx:id="txtPhone" promptText="Phone number (10 digits)" maxWidth="280" />
+    <PasswordField fx:id="txtPassword" promptText="Password" maxWidth="280" />
+    <PasswordField fx:id="txtConfirm" promptText="Confirm password" maxWidth="280" />
+    <Label text="At least 8 characters: uppercase, lowercase, number and symbol." styleClass="subtitle" />
+    <CheckBox fx:id="chkTerms" text="I accept the terms and conditions" />
+    <Button text="Sign Up" prefWidth="280" onAction="#signUp" defaultButton="true" />
+    <Button text="Back" prefWidth="280" styleClass="secondary" onAction="#goBack" />
+</VBox>

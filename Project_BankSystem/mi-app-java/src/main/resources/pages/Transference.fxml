@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.TransferenceController">
+    <Label text="Transfer" styleClass="title" />
+    <TextField fx:id="txtAccount" promptText="Destination account (16 digits)" maxWidth="280" />
+    <TextField fx:id="txtAmount" promptText="Amount" maxWidth="280" />
+    <TextField fx:id="txtCode" promptText="Security code" maxWidth="280" />
+    <Label text="Type this code to confirm" styleClass="subtitle" />
+    <Label fx:id="lblCode" styleClass="code" />
+    <Button text="Confirm" prefWidth="280" onAction="#confirm" defaultButton="true" />
+    <Button text="Back" prefWidth="280" styleClass="secondary" onAction="#goBack" />
+</VBox>

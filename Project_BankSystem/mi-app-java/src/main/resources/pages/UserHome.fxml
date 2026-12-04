@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.UserHomeController">
+    <Label fx:id="lblName" styleClass="title" />
+    <VBox spacing="4" alignment="CENTER" maxWidth="360" styleClass="card">
+        <Label text="Available balance" styleClass="subtitle" />
+        <Label fx:id="lblBalance" styleClass="balance" />
+        <Label fx:id="lblAccount" styleClass="subtitle" />
+    </VBox>
+    <Button text="Transfer" prefWidth="280" onAction="#goToTransference" />
+    <Button text="Deposit" prefWidth="280" onAction="#goToDeposit" />
+    <Button text="History" prefWidth="280" onAction="#goToHistory" />
+    <Button text="Log Out" prefWidth="280" styleClass="secondary" onAction="#logOut" />
+</VBox>

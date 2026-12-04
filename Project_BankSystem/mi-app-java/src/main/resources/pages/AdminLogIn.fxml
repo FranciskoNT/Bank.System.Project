@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.AdminLogInController">
+    <Label text="Administrator" styleClass="title" />
+    <TextField fx:id="txtName" promptText="Username" maxWidth="280" />
+    <PasswordField fx:id="txtPassword" promptText="Password" maxWidth="280" />
+    <PasswordField fx:id="txtCode" promptText="Access code" maxWidth="280" />
+    <Button text="Log In" prefWidth="280" onAction="#logIn" defaultButton="true" />
+    <Button text="Back" prefWidth="280" styleClass="secondary" onAction="#goBack" />
+</VBox>

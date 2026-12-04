@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" alignment="CENTER" styleClass="screen"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.UserDetailController">
+    <Label text="User profile" styleClass="title" />
+    <VBox spacing="8" maxWidth="360" styleClass="card">
+        <Label fx:id="lblName" />
+        <Label fx:id="lblId" />
+        <Label fx:id="lblAccount" />
+        <Label fx:id="lblBalance" />
+        <Label fx:id="lblEmail" />
+        <Label fx:id="lblPhone" />
+    </VBox>
+    <Button text="Back" prefWidth="280" styleClass="secondary" onAction="#goBack" />
+</VBox>
