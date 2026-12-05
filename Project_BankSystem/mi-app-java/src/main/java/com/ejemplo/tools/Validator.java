@@ -1,6 +1,6 @@
 package com.ejemplo.tools;
 
-import java.math.BigDecimal;
+import java.math.BigDecimal; //For monetary values, BigDecimal is preferred over float or double to avoid precision issues.
 
 //Rules of validation for user input. The maximum lengths match the database columns.
 public final class Validator {

@@ -1,8 +1,8 @@
 package com.ejemplo.tools;
 
-import java.io.IOException;
-import java.io.UncheckedIOException;
-import java.net.URL;
+import java.io.IOException; //For handling input/output exceptions when loading FXML files.
+import java.io.UncheckedIOException; //For wrapping checked IOExceptions in an unchecked exception to avoid mandatory exception handling in the calling code.
+import java.net.URL; //For locating resources such as FXML files and stylesheets.
 
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;

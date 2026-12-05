@@ -1,6 +1,6 @@
 package com.ejemplo.tools;
 
-import java.security.SecureRandom;
+import java.security.SecureRandom; //For generating secure random numbers, SecureRandom is preferred over Random for better randomness and security.
 
 //Generates random numbers for various purposes, such as account numbers or security codes.
 public final class RandomNumbers {

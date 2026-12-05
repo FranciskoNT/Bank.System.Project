@@ -1,7 +1,7 @@
 package com.ejemplo.tools;
 
-import javafx.scene.control.Alert;
-import javafx.scene.control.ButtonType;
+import javafx.scene.control.Alert; //For displaying alert dialogs to the user.
+import javafx.scene.control.ButtonType; //For handling user responses in alert dialogs, such as OK or Cancel buttons.
 
 public final class Alerts {
 

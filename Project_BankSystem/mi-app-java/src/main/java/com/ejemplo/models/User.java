@@ -1,6 +1,6 @@
 package com.ejemplo.models;
 
-import java.math.BigDecimal;
+import java.math.BigDecimal; //For monetary values, BigDecimal is preferred over float or double to avoid precision issues.
 
 public class User {
 
