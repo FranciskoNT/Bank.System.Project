@@ -19,6 +19,7 @@ public class UserDetailController {
     @FXML private Label lblBalance;
     @FXML private Label lblEmail;
     @FXML private Label lblPhone;
+    private User currentUser;
 
     // DAO responsible for retrieving user details from the database.
     private final UserDetailDAO userDetailDAO = new UserDetailDAO();
@@ -31,6 +32,8 @@ public class UserDetailController {
                 Alerts.error("This user is no longer available.");
                 return;
             }
+            currentUser = user;
+            lblName.setText("Name: " + user.getName());
             lblName.setText("Name: " + user.getName());
             lblId.setText("User number: " + user.getId());
             lblAccount.setText("Account: " + user.getAccountNumber());
@@ -40,6 +43,16 @@ public class UserDetailController {
         } catch (SQLException e) {
             Alerts.databaseError(e);
         }
+    }
+
+    // Opens the movements of the user shown in this profile.
+    @FXML
+    private void viewMovements() {
+        if (currentUser == null) {
+            return;
+        }
+        UserMovementsController movements = Navigator.goTo("UserMovements");
+        movements.showMovements(currentUser.getId(), currentUser.getName());
     }
 
     // This method navigates back to the admin home view, allowing the user to return to the previous screen.

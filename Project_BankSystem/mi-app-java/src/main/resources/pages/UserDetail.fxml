@@ -13,5 +13,6 @@
         <Label fx:id="lblEmail" />
         <Label fx:id="lblPhone" />
     </VBox>
+    <Button text="View movements" prefWidth="280" onAction="#viewMovements" />
     <Button text="Back" prefWidth="280" styleClass="secondary" onAction="#goBack" />
 </VBox>

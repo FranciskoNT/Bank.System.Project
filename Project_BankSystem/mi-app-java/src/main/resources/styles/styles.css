@@ -1,5 +1,4 @@
-/* Diseño minimalista blanco y verde */
-
+/*Styles for the Bank System Application*/
 .root {
     -verde: #15803d;
     -verde-oscuro: #14532d;
@@ -16,32 +15,37 @@
     -fx-faint-focus-color: transparent;
 }
 
+/* Screens */
 .screen {
     -fx-padding: 24 40 24 40;
 }
 
-/* Textos */
+/* Texts */
 .label {
     -fx-text-fill: -texto;
 }
 
+/* Titles */
 .title {
     -fx-font-size: 26px;
     -fx-font-weight: bold;
     -fx-text-fill: -verde-oscuro;
 }
 
+/* Subtitles */
 .subtitle {
     -fx-font-size: 13px;
     -fx-text-fill: -texto-suave;
 }
 
+/* Balance display */
 .balance {
     -fx-font-size: 34px;
     -fx-font-weight: bold;
     -fx-text-fill: -verde;
 }
 
+/* Code display */
 .code {
     -fx-font-size: 24px;
     -fx-font-weight: bold;
@@ -51,22 +55,25 @@
     -fx-padding: 6 24 6 24;
 }
 
+/* Status messages */
 .status {
     -fx-font-size: 12px;
     -fx-text-fill: -texto-suave;
 }
 
+/* Error status */
 .status-error {
     -fx-text-fill: -peligro;
 }
 
+/* Cards */
 .card {
     -fx-background-color: -verde-suave;
     -fx-background-radius: 10;
     -fx-padding: 16;
 }
 
-/* Campos de texto */
+/* Text Fields */
 .text-field,
 .password-field {
     -fx-background-color: white;
@@ -82,7 +89,7 @@
     -fx-prompt-text-fill: #9ca3af;
 }
 
-/* Botón principal */
+/* Primary button */
 .button {
     -fx-background-color: -verde;
     -fx-background-radius: 6;
@@ -98,7 +105,7 @@
     -fx-border-color: -verde-oscuro;
 }
 
-/* Botón secundario */
+/* Secondary button */
 .button.secondary {
     -fx-background-color: white;
     -fx-text-fill: -verde;
@@ -108,7 +115,7 @@
     -fx-background-color: -verde-suave;
 }
 
-/* Botón para eliminar */
+/* Delete Button */
 .button.danger {
     -fx-background-color: white;
     -fx-border-color: -peligro;
@@ -119,7 +126,7 @@
     -fx-background-color: #fef2f2;
 }
 
-/* Tablas */
+/* Tables */
 .table-view {
     -fx-background-color: white;
     -fx-border-color: -borde;
@@ -133,11 +140,12 @@
     -fx-background-color: -verde-suave;
 }
 
+/* Table row selection */
 .table-row-cell:selected .table-cell {
     -fx-text-fill: -verde-oscuro;
 }
 
-/* Ventanas de aviso */
+/* Warning Dialog */
 .dialog-pane {
     -fx-background-color: white;
 }
